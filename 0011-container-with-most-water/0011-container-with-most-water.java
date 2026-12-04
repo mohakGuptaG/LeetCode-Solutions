@@ -1,22 +1,23 @@
 class Solution {
     public int maxArea(int[] height) {
-        int curr = 0;
-        int max = 0;
-        
-        int i=0, j=height.length-1;
+        int left = 0;
+        int right = height.length - 1;
 
-        while(i<j){
-            if(height[i]<=height[j]){
-                curr = height[i]*(j-i);
+        int max = 0;
+
+        while(left < right){
+            if(height[left] <= height[right]){
+                int curr = height[left] * (right - left);
                 max = Math.max(max, curr);
-                i++;
+                left++;
             }
             else{
-                curr = height[j]*(j-i);
+                int curr = height[right] * (right - left);
                 max = Math.max(max, curr);
-                j--;
+                right--;
             }
         }
+
         return max;
     }
 }
