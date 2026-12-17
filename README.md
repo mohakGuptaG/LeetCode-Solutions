@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3870-minimum-moves-to-clean-the-classroom) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Dynamic Programming
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1212-sequential-digits](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/1212-sequential-digits) |
 | [1291-sequential-digits](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/1291-sequential-digits) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3820-number-of-unique-xor-triplets-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
