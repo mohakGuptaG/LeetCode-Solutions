@@ -8,6 +8,11 @@ class Solution {
             if(s.equals(temp)){
                 return true;
             }
+
+            if(temp.length() > s.length())
+            {
+                return false;
+            }
         }
 
         return false;
