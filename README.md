@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [3859-maximum-product-of-two-digits](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3859-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## String
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3812-smallest-palindromic-rearrangement-i](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3812-smallest-palindromic-rearrangement-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/mohakGuptaG/LeetCode-Solutions/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
