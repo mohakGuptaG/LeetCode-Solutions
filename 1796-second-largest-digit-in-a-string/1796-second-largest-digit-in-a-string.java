@@ -6,7 +6,7 @@ class Solution {
 
         for(int i=0; i<s.length(); i++){
             if(Character.isDigit(s.charAt(i))){
-                int digit = Integer.valueOf(s.charAt(i) - '0');
+                int digit = s.charAt(i) - '0';
 
                 if(digit > max){
                     ans = max;
